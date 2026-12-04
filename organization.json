@@ -4,5 +4,10 @@
   "description": "Software engineering company building custom (AI-native) developer tools and IDEs for clients",
   "website": "https://eclipsesource.com",
   "color": "#83aadd",
-  "trusts": [{ "org": "ai-registry", "artifactTypes": { "skills": {} } }]
+  "trusts": [
+    { "org": "ai-registry", "artifactTypes": { "skills": {} } },
+    { "org": "aws", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {} } },
+    { "org": "docker", "artifactTypes": { "skills": {}, "mcp": {} } },
+    { "org": "typefox", "artifactTypes": { "skills": {} } }
+  ]
 }
