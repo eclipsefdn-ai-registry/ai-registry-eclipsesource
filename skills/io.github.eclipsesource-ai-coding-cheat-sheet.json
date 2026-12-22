@@ -1,0 +1,8 @@
+{
+    "skillId": "io.github.eclipsesource-ai-coding-cheat-sheet",
+    "date": "2026-12-21",
+    "source": {
+        "url": "https://github.com/eclipsesource/ai-coding-cheat-sheet.git",
+        "path": "skills/*"
+    }
+}
